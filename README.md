@@ -12,6 +12,14 @@ Instead of simply enlarging the textures and making everything appear bigger on 
 
 The tool automatically scans the game's assets and installed mods, processes the selected textures, and generates a separate package that can be loaded by Starbound.
 
+## Visual Comparison
+
+See the difference between the original Starbound textures and the enhanced versions generated with xBRZ 4X.
+
+<p align="center">
+  <img src="images/comparison.png" width="100%" alt="Starbound original vs xBRZ 4X">
+</p>
+
 ## How Does It Work?
 
 The project consists of two main components:
